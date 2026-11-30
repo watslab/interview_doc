@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" font-family="'Segoe UI',Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 860" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <title>AI 大模型发展时间线：从反向传播（1986）到 Agentic AI（2025）的六个阶段</title>
   <defs>
     <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
     <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#90A4AE"/></marker>
   </defs>
 
   <!-- Background -->
-  <rect x="10" y="10" width="1380" height="880" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="10" y="10" width="1380" height="840" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
 
   <!-- Title -->
   <text x="700" y="55" text-anchor="middle" dominant-baseline="central" font-size="26" font-weight="bold" fill="#263238">AI 大模型发展时间线</text>
@@ -52,8 +53,9 @@
   <text x="130" y="278" text-anchor="middle" dominant-baseline="central" font-size="13" font-weight="bold" fill="#546E7A">前深度学习时代</text>
   <line x1="50" y1="296" x2="210" y2="296" stroke="#ECEFF1" stroke-width="1"/>
   <text x="130" y="320" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">反向传播 BP (1986)</text>
-  <text x="130" y="350" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">深度信念网络 (2006)</text>
-  <text x="130" y="400" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C" font-style="italic">神经网络奠基期</text>
+  <text x="130" y="350" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">LSTM (1997)</text>
+  <text x="130" y="380" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">深度信念网络 (2006)</text>
+  <text x="130" y="465" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C">神经网络奠基期</text>
 
   <!-- Stage 2: 深度学习复兴 (Blue) -->
   <rect x="258" y="200" width="200" height="300" rx="8" fill="#FFFFFF" stroke="#90CAF9" stroke-width="1.5" filter="url(#s1)"/>
@@ -65,7 +67,7 @@
   <text x="358" y="320" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">AlexNet (2012)</text>
   <text x="358" y="350" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">GAN (2014)</text>
   <text x="358" y="380" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">Seq2Seq+Attn (2014)</text>
-  <text x="358" y="430" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C" font-style="italic">CNN/RNN 黄金期</text>
+  <text x="358" y="465" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C">CNN/RNN 黄金期</text>
 
   <!-- Stage 3: Transformer革命 (Purple) -->
   <rect x="486" y="200" width="200" height="300" rx="8" fill="#FFFFFF" stroke="#CE93D8" stroke-width="1.5" filter="url(#s1)"/>
@@ -76,7 +78,7 @@
   <line x1="506" y1="296" x2="666" y2="296" stroke="#F3E5F5" stroke-width="1"/>
   <text x="586" y="320" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">Transformer (2017)</text>
   <text x="586" y="350" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">GPT-1 / BERT (2018)</text>
-  <text x="586" y="400" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C" font-style="italic">注意力一统天下</text>
+  <text x="586" y="465" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C">注意力一统天下</text>
 
   <!-- Stage 4: 预训练规模化 (Orange) -->
   <rect x="714" y="200" width="200" height="300" rx="8" fill="#FFFFFF" stroke="#FFB74D" stroke-width="1.5" filter="url(#s1)"/>
@@ -89,7 +91,7 @@
   <text x="814" y="350" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">GPT-3 (2020)</text>
   <text x="814" y="380" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">Scaling Law (2020)</text>
   <text x="814" y="410" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">Chinchilla (2022)</text>
-  <text x="814" y="455" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C" font-style="italic">"大即美" 时代</text>
+  <text x="814" y="465" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C">"大即美" 时代</text>
 
   <!-- Stage 5: 对齐与爆发 (Green) -->
   <rect x="942" y="200" width="200" height="300" rx="8" fill="#FFFFFF" stroke="#A5D6A7" stroke-width="1.5" filter="url(#s1)"/>
@@ -101,7 +103,7 @@
   <text x="1042" y="320" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">ChatGPT (2022.11)</text>
   <text x="1042" y="350" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">GPT-4 (2023)</text>
   <text x="1042" y="380" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">LLaMA (2023)</text>
-  <text x="1042" y="430" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C" font-style="italic">RLHF 与开源浪潮</text>
+  <text x="1042" y="465" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C">RLHF 与开源浪潮</text>
 
   <!-- Stage 6: 推理与智能体 (Red) -->
   <rect x="1170" y="200" width="200" height="300" rx="8" fill="#FFFFFF" stroke="#EF9A9A" stroke-width="1.5" filter="url(#s1)"/>
@@ -113,33 +115,33 @@
   <text x="1270" y="320" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">o1 (2024.9)</text>
   <text x="1270" y="350" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">DeepSeek-R1 (2025.1)</text>
   <text x="1270" y="380" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#37474F">Agentic AI (2025)</text>
-  <text x="1270" y="430" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C" font-style="italic">推理 + 智能体新范式</text>
+  <text x="1270" y="465" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#78909C">推理 + 智能体新范式</text>
 
   <!-- Bottom panel: Legend + Insights -->
   <rect x="30" y="560" width="1340" height="260" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
 
   <text x="50" y="585" text-anchor="start" dominant-baseline="central" font-size="13" font-weight="bold" fill="#37474F">阶段图例</text>
 
-  <!-- Legend swatches row -->
+  <!-- Legend swatches row (uniform 160px slots) -->
   <rect x="50" y="610" width="14" height="14" fill="#546E7A" rx="2"/>
   <text x="70" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">前深度学习时代</text>
 
-  <rect x="220" y="610" width="14" height="14" fill="#1E88E5" rx="2"/>
-  <text x="240" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">深度学习复兴</text>
+  <rect x="210" y="610" width="14" height="14" fill="#1E88E5" rx="2"/>
+  <text x="230" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">深度学习复兴</text>
 
-  <rect x="380" y="610" width="14" height="14" fill="#7B1FA2" rx="2"/>
-  <text x="400" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">Transformer 革命</text>
+  <rect x="370" y="610" width="14" height="14" fill="#7B1FA2" rx="2"/>
+  <text x="390" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">Transformer 革命</text>
 
-  <rect x="560" y="610" width="14" height="14" fill="#F57C00" rx="2"/>
-  <text x="580" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">预训练规模化</text>
+  <rect x="530" y="610" width="14" height="14" fill="#F57C00" rx="2"/>
+  <text x="550" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">预训练规模化</text>
 
-  <rect x="720" y="610" width="14" height="14" fill="#43A047" rx="2"/>
-  <text x="740" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">对齐与爆发</text>
+  <rect x="690" y="610" width="14" height="14" fill="#43A047" rx="2"/>
+  <text x="710" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">对齐与爆发</text>
 
-  <rect x="860" y="610" width="14" height="14" fill="#E53935" rx="2"/>
-  <text x="880" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">推理与智能体</text>
+  <rect x="850" y="610" width="14" height="14" fill="#E53935" rx="2"/>
+  <text x="870" y="617" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">推理与智能体</text>
 
-  <text x="1020" y="617" text-anchor="start" dominant-baseline="central" font-size="10" fill="#90A4AE" font-style="italic">阶段划分以代表性事件时间为准</text>
+  <text x="1350" y="617" text-anchor="end" dominant-baseline="central" font-size="10" fill="#78909C">阶段划分以代表性事件时间为准</text>
 
   <!-- Divider -->
   <line x1="50" y1="650" x2="1350" y2="650" stroke="#ECEFF1" stroke-width="1"/>
@@ -147,15 +149,15 @@
   <!-- Insights section -->
   <text x="50" y="675" text-anchor="start" dominant-baseline="central" font-size="13" font-weight="bold" fill="#37474F">关键演进洞察</text>
 
-  <circle cx="58" cy="705" r="3" fill="#1E88E5"/>
+  <circle cx="58" cy="705" r="3" fill="#78909C"/>
   <text x="70" y="705" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">模型规模：百万参数 → 千亿参数 → 万亿参数，Scaling Law 驱动持续突破</text>
 
-  <circle cx="58" cy="735" r="3" fill="#43A047"/>
+  <circle cx="58" cy="735" r="3" fill="#78909C"/>
   <text x="70" y="735" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">训练范式：监督学习 → 预训练+微调 → 预训练+对齐（SFT+RLHF）</text>
 
-  <circle cx="58" cy="765" r="3" fill="#E53935"/>
+  <circle cx="58" cy="765" r="3" fill="#78909C"/>
   <text x="70" y="765" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">能力跃迁：感知 → 生成 → 推理 → 智能体，从被动回答走向主动规划与工具调用</text>
 
-  <circle cx="58" cy="795" r="3" fill="#7B1FA2"/>
+  <circle cx="58" cy="795" r="3" fill="#78909C"/>
   <text x="70" y="795" text-anchor="start" dominant-baseline="central" font-size="11" fill="#37474F">开源生态：LLaMA 系列引爆开源浪潮，DeepSeek 等推动推理能力民主化</text>
 </svg>

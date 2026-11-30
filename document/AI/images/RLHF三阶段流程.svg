@@ -1,15 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'Segoe UI',Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 550" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <title>RLHF 三阶段训练流程：SFT 监督微调 → RM 奖励模型 → PPO 强化学习，三阶段协同实现 3H 人类对齐</title>
   <defs>
     <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
     <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#90A4AE"/></marker>
-    <marker id="ahr" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#7B1FA2"/></marker>
+    <marker id="ahb" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#1E88E5"/></marker>
+    <marker id="aho" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#F57C00"/></marker>
+    <marker id="ahg" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#43A047"/></marker>
   </defs>
 
   <!-- Background -->
-  <rect x="10" y="10" width="1180" height="540" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="10" y="5" width="1180" height="540" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
 
   <!-- Title -->
-  <text x="600" y="30" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="bold" fill="#263238">RLHF 三阶段训练流程</text>
+  <text x="600" y="27.5" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="bold" fill="#263238">RLHF 三阶段训练流程</text>
 
   <!-- ========== Stage 1: SFT 监督微调 (Blue) ========== -->
   <rect x="40" y="50" width="800" height="130" rx="8" fill="#FFFFFF" stroke="#90CAF9" stroke-width="1.5" filter="url(#s1)"/>
@@ -21,18 +24,15 @@
   <!-- Feature points -->
   <circle cx="70" cy="105" r="3" fill="#1E88E5"/>
   <text x="85" y="105" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">指令-回答对数据</text>
-  <text x="820" y="105" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">高质量人工标注的指令-响应样本</text>
+  <text x="820" y="105" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">高质量人工标注的指令-响应样本</text>
 
   <circle cx="70" cy="132" r="3" fill="#1E88E5"/>
   <text x="85" y="132" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">学习对话格式</text>
-  <text x="820" y="132" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">适应交互式问答与多轮对话</text>
+  <text x="820" y="132" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">适应交互式问答与多轮对话</text>
 
   <circle cx="70" cy="159" r="3" fill="#1E88E5"/>
   <text x="85" y="159" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">监督学习训练基座</text>
-  <text x="820" y="159" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">在预训练模型上交叉熵微调</text>
-
-  <!-- Arrow 1: Stage 1 → Stage 2 -->
-  <line x1="440" y1="180" x2="440" y2="210" stroke="#90A4AE" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="820" y="159" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">在预训练模型上交叉熵微调</text>
 
   <!-- ========== Stage 2: RM 奖励模型训练 (Orange) ========== -->
   <rect x="40" y="210" width="800" height="130" rx="8" fill="#FFFFFF" stroke="#FFB74D" stroke-width="1.5" filter="url(#s1)"/>
@@ -43,18 +43,15 @@
 
   <circle cx="70" cy="265" r="3" fill="#F57C00"/>
   <text x="85" y="265" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">偏好排序数据</text>
-  <text x="820" y="265" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">人工对多个回答进行 A/B 偏好标注</text>
+  <text x="820" y="265" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">人工对多个回答进行 A/B 偏好标注</text>
 
   <circle cx="70" cy="292" r="3" fill="#F57C00"/>
   <text x="85" y="292" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">Bradley-Terry 模型</text>
-  <text x="820" y="292" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">基于成对比较的概率模型建模偏好</text>
+  <text x="820" y="292" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">基于成对比较的概率模型建模偏好</text>
 
   <circle cx="70" cy="319" r="3" fill="#F57C00"/>
   <text x="85" y="319" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">学习打分函数</text>
-  <text x="820" y="319" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">输出回答质量的标量奖励值 r(x, y)</text>
-
-  <!-- Arrow 2: Stage 2 → Stage 3 -->
-  <line x1="440" y1="340" x2="440" y2="370" stroke="#90A4AE" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="820" y="319" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">输出回答质量的标量奖励值 r(x, y)</text>
 
   <!-- ========== Stage 3: PPO 强化学习 (Green) ========== -->
   <rect x="40" y="370" width="800" height="130" rx="8" fill="#FFFFFF" stroke="#A5D6A7" stroke-width="1.5" filter="url(#s1)"/>
@@ -65,53 +62,62 @@
 
   <circle cx="70" cy="425" r="3" fill="#43A047"/>
   <text x="85" y="425" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">奖励信号优化</text>
-  <text x="820" y="425" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">用 RM 打分作为奖励，PPO 策略梯度更新</text>
+  <text x="820" y="425" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">用 RM 打分作为奖励，PPO 策略梯度更新</text>
 
   <circle cx="70" cy="452" r="3" fill="#43A047"/>
   <text x="85" y="452" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">KL 散度约束</text>
-  <text x="820" y="452" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">限制策略偏离 SFT 参考模型，防止崩坏</text>
+  <text x="820" y="452" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">限制策略偏离 SFT 参考模型，防止崩坏</text>
 
   <circle cx="70" cy="479" r="3" fill="#43A047"/>
   <text x="85" y="479" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="600" fill="#37474F">对齐人类偏好</text>
-  <text x="820" y="479" text-anchor="end" dominant-baseline="central" font-size="11" fill="#90A4AE" font-style="italic">最终模型输出符合人类意图与价值观</text>
+  <text x="820" y="479" text-anchor="end" dominant-baseline="central" font-size="11" fill="#78909C">最终模型输出符合人类意图与价值观</text>
 
   <!-- ========== Right Goal Panel ========== -->
-  <rect x="880" y="50" width="280" height="450" rx="8" fill="#FFFFFF" stroke="#CE93D8" stroke-width="1.5" filter="url(#s1)"/>
-  <path d="M888,50 H1152 Q1160,50 1160,58 V100 H880 V58 Q880,50 888,50Z" fill="#7B1FA2"/>
-  <text x="1020" y="75" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="bold" fill="#FFFFFF">RLHF 最终目标</text>
+  <rect x="890" y="50" width="270" height="450" rx="8" fill="#FFFFFF" stroke="#CE93D8" stroke-width="1.5" filter="url(#s1)"/>
+  <path d="M898,50 H1152 Q1160,50 1160,58 V100 H890 V58 Q890,50 898,50Z" fill="#7B1FA2"/>
+  <text x="1025" y="75" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="bold" fill="#FFFFFF">RLHF 最终目标</text>
 
   <!-- 3H items -->
-  <circle cx="910" cy="140" r="10" fill="#1E88E5"/>
-  <text x="910" y="140" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">H</text>
-  <text x="930" y="140" text-anchor="start" dominant-baseline="central" font-size="14" font-weight="bold" fill="#1E88E5">Helpful</text>
-  <text x="930" y="160" text-anchor="start" dominant-baseline="central" font-size="11" fill="#546E7A">有用 · 满足用户需求</text>
+  <circle cx="920" cy="139" r="10" fill="#1E88E5"/>
+  <text x="920" y="139" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">H</text>
+  <text x="940" y="139" text-anchor="start" dominant-baseline="central" font-size="14" font-weight="bold" fill="#1E88E5">Helpful</text>
+  <text x="940" y="159" text-anchor="start" dominant-baseline="central" font-size="11" fill="#546E7A">有用 · 满足用户需求</text>
 
-  <circle cx="910" cy="210" r="10" fill="#43A047"/>
-  <text x="910" y="210" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">H</text>
-  <text x="930" y="210" text-anchor="start" dominant-baseline="central" font-size="14" font-weight="bold" fill="#43A047">Harmless</text>
-  <text x="930" y="230" text-anchor="start" dominant-baseline="central" font-size="11" fill="#546E7A">无害 · 不产生有害内容</text>
+  <circle cx="920" cy="201" r="10" fill="#43A047"/>
+  <text x="920" y="201" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">H</text>
+  <text x="940" y="201" text-anchor="start" dominant-baseline="central" font-size="14" font-weight="bold" fill="#43A047">Harmless</text>
+  <text x="940" y="221" text-anchor="start" dominant-baseline="central" font-size="11" fill="#546E7A">无害 · 不产生有害内容</text>
 
-  <circle cx="910" cy="280" r="10" fill="#F57C00"/>
-  <text x="910" y="280" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">H</text>
-  <text x="930" y="280" text-anchor="start" dominant-baseline="central" font-size="14" font-weight="bold" fill="#F57C00">Honest</text>
-  <text x="930" y="300" text-anchor="start" dominant-baseline="central" font-size="11" fill="#546E7A">诚实 · 不编造虚假信息</text>
+  <circle cx="920" cy="263" r="10" fill="#F57C00"/>
+  <text x="920" y="263" text-anchor="middle" dominant-baseline="central" font-size="11" font-weight="bold" fill="#FFFFFF">H</text>
+  <text x="940" y="263" text-anchor="start" dominant-baseline="central" font-size="14" font-weight="bold" fill="#F57C00">Honest</text>
+  <text x="940" y="283" text-anchor="start" dominant-baseline="central" font-size="11" fill="#546E7A">诚实 · 不编造虚假信息</text>
 
   <!-- Divider -->
-  <line x1="900" y1="335" x2="1140" y2="335" stroke="#F3E5F5" stroke-width="1"/>
+  <line x1="910" y1="301.5" x2="1140" y2="301.5" stroke="#F3E5F5" stroke-width="1"/>
 
   <!-- Summary -->
-  <text x="1020" y="360" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#546E7A">三阶段递进训练</text>
-  <text x="1020" y="385" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#7B1FA2">实现人类意图对齐</text>
+  <text x="1025" y="320" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#546E7A">三阶段递进训练</text>
+  <text x="1025" y="344" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="bold" fill="#7B1FA2">实现人类意图对齐</text>
 
   <!-- Target icon -->
-  <circle cx="1020" cy="430" r="18" fill="#F3E5F5" stroke="#7B1FA2" stroke-width="2"/>
-  <circle cx="1020" cy="430" r="10" fill="#FFFFFF" stroke="#7B1FA2" stroke-width="1.5"/>
-  <circle cx="1020" cy="430" r="4" fill="#7B1FA2"/>
+  <circle cx="1025" cy="395" r="18" fill="#F3E5F5" stroke="#7B1FA2" stroke-width="2"/>
+  <circle cx="1025" cy="395" r="10" fill="#FFFFFF" stroke="#7B1FA2" stroke-width="1.5"/>
+  <circle cx="1025" cy="395" r="4" fill="#7B1FA2"/>
 
-  <!-- Arrow from Stage 3 to Goal Panel -->
-  <line x1="840" y1="435" x2="995" y2="435" stroke="#7B1FA2" stroke-width="2" marker-end="url(#ahr)"/>
-  <text x="917" y="422" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#7B1FA2" font-style="italic" font-weight="600">对齐目标</text>
+  <!-- Reference notes -->
+  <text x="1025" y="446" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#546E7A">代表工作：InstructGPT</text>
+  <text x="1025" y="466" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#546E7A">简化变体：DPO（无需 RM）</text>
 
-  <!-- Footer note -->
-  <text x="600" y="535" text-anchor="middle" dominant-baseline="central" font-size="10" fill="#90A4AE" font-style="italic">SFT 提供对话能力基础 · RM 学习人类偏好 · PPO 在 RM 引导下优化策略 · 三者协同实现 3H 对齐</text>
+  <!-- Connection Lines (drawn last for correct z-order) -->
+  <!-- Stage transitions -->
+  <line x1="440" y1="180" x2="440" y2="210" stroke="#90A4AE" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="440" y1="340" x2="440" y2="370" stroke="#90A4AE" stroke-width="2" marker-end="url(#ah)"/>
+  <!-- Each stage contributes to the final goal (arrow colored by sender stage) -->
+  <line x1="840" y1="115" x2="889" y2="115" stroke="#1E88E5" stroke-width="2" marker-end="url(#ahb)"/>
+  <line x1="840" y1="275" x2="889" y2="275" stroke="#F57C00" stroke-width="2" marker-end="url(#aho)"/>
+  <line x1="840" y1="435" x2="889" y2="435" stroke="#43A047" stroke-width="2" marker-end="url(#ahg)"/>
+
+  <!-- Footer note (centered in bottom band 500-545) -->
+  <text x="600" y="522.5" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#78909C">SFT 提供对话能力基础 · RM 学习人类偏好 · PPO 在 RM 引导下优化策略 · 三者协同实现 3H 对齐</text>
 </svg>
