@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 220" font-family="'Segoe UI',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#90A4AE"/></marker>
+  </defs>
+
+  <rect x="10" y="10" width="940" height="200" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="475" y="55" font-size="15" font-weight="bold" fill="#333333" text-anchor="middle">Top-K 与 Top-P 协同采样流程</text>
+
+  <!-- 流程节点 -->
+  <rect x="30" y="90" width="140" height="64" rx="8" fill="#FFFFFF" stroke="#546E7A" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="46" cy="106" r="9" fill="#546E7A"/>
+  <text x="46" y="109" font-size="9" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="100" y="117" font-size="12" font-weight="600" fill="#333333" text-anchor="middle">原始概率分布</text>
+  <text x="100" y="135" font-size="10" fill="#999999" text-anchor="middle">softmax 输出</text>
+
+  <rect x="210" y="90" width="170" height="64" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="226" cy="106" r="9" fill="#F57C00"/>
+  <text x="226" y="109" font-size="9" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="295" y="117" font-size="12" font-weight="600" fill="#333333" text-anchor="middle">Temperature 缩放</text>
+  <text x="295" y="135" font-size="10" fill="#999999" text-anchor="middle">调整分布平滑程度</text>
+
+  <rect x="420" y="90" width="140" height="64" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="436" cy="106" r="9" fill="#1E88E5"/>
+  <text x="436" y="109" font-size="9" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="490" y="117" font-size="12" font-weight="600" fill="#333333" text-anchor="middle">Top-K 过滤</text>
+  <text x="490" y="135" font-size="10" fill="#999999" text-anchor="middle">保留前 k 个候选</text>
+
+  <rect x="600" y="90" width="140" height="64" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="616" cy="106" r="9" fill="#1E88E5"/>
+  <text x="616" y="109" font-size="9" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="670" y="117" font-size="12" font-weight="600" fill="#333333" text-anchor="middle">Top-P 过滤</text>
+  <text x="670" y="135" font-size="10" fill="#999999" text-anchor="middle">累积概率达 p 截断</text>
+
+  <rect x="780" y="90" width="140" height="64" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="796" cy="106" r="9" fill="#43A047"/>
+  <text x="796" y="109" font-size="9" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="850" y="117" font-size="12" font-weight="600" fill="#333333" text-anchor="middle">采样输出</text>
+  <text x="850" y="135" font-size="10" fill="#999999" text-anchor="middle">随机选取 Token</text>
+
+  <!-- 连接箭头（绘制于节点之后） -->
+  <line x1="171" y1="122" x2="197" y2="122" stroke="#90A4AE" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="381" y1="122" x2="407" y2="122" stroke="#90A4AE" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="561" y1="122" x2="587" y2="122" stroke="#90A4AE" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="741" y1="122" x2="767" y2="122" stroke="#90A4AE" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <text x="475" y="186" font-size="10" fill="#757575" text-anchor="middle">注意：Temperature 与 Top-P 建议只调整其一，避免同时调整导致分布难以控制</text>
+</svg>

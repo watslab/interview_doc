@@ -1,5 +1,7 @@
 # Spring AI 框架详解
 
+> 本文为 AI 技术体系专题层文档（工具与框架域）。全景拼图、核心概念速览与阅读路径见《AI 技术体系总论》：[AI 技术体系总论](./AI%20技术体系总论.md)。
+
 ## 一、概述
 
 Spring AI 是 Spring 生态体系下专为 AI 应用开发打造的开源框架，核心定位是"降低 Java 开发者集成 AI 能力的门槛"——通过提供统一 API 与标准化抽象，屏蔽不同 AI 供应商的底层差异，让开发者无需关注复杂的 AI 接口适配，即可快速在 Spring 应用中嵌入 AI 功能。
@@ -624,6 +626,8 @@ ollama serve
 | **Pinecone** | 云托管 | `spring-ai-pinecone-store` |
 | **Redis** | 缓存扩展 | `spring-ai-redis-store` |
 | **MongoDB Atlas** | 文档数据库 | `spring-ai-mongodb-atlas-store` |
+
+向量数据库的相似度计算原理、索引算法与选型决策，详见《向量数据库选型与原理详解》：[向量数据库选型与原理详解](./向量数据库选型与原理详解.md)。
 
 ### 7.2 向量存储使用示例
 
