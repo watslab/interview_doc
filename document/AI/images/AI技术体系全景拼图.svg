@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 610" font-family="'Segoe UI',Arial,sans-serif">
+  <title>AI 技术体系全景拼图</title>
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+  </defs>
+
+  <rect x="10" y="10" width="900" height="590" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 顶部导航条 -->
+  <rect x="40" y="32" width="840" height="46" rx="8" fill="#E3F2FD" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="460" y="60" font-size="14" font-weight="bold" fill="#154B7A" text-anchor="middle">AI 技术体系总论（导航入口）：全景拼图 · 核心概念速览 · 阅读路径</text>
+
+  <!-- ===== 第一行 ===== -->
+  <!-- 模型域 -->
+  <rect x="40" y="100" width="260" height="210" rx="8" fill="#E3F2FD" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <path d="M48,100 H292 Q300,100 300,108 V130 H40 V108 Q40,100 48,100Z" fill="#1E88E5"/>
+  <text x="170" y="120" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">模型域 · 模型技术与训练范式</text>
+  <rect x="52" y="142" width="236" height="44" rx="6" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5"/>
+  <text x="62" y="168" font-size="11" font-weight="600" fill="#333333">AI 大模型技术发展历程</text>
+  <rect x="240" y="156" width="38" height="16" rx="3" fill="#43A047"/>
+  <text x="259" y="167" font-size="9" fill="#FFFFFF" text-anchor="middle">已覆盖</text>
+  <rect x="52" y="198" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="170" y="224" font-size="11" fill="#757575" text-anchor="middle">预留 · 模型架构与训练原理</text>
+  <rect x="52" y="254" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="170" y="280" font-size="11" fill="#757575" text-anchor="middle">预留 · 训练与微调工具链</text>
+
+  <!-- 应用域 -->
+  <rect x="330" y="100" width="260" height="210" rx="8" fill="#E8F5E9" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <path d="M338,100 H582 Q590,100 590,108 V130 H330 V108 Q330,100 338,100Z" fill="#43A047"/>
+  <text x="460" y="120" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">应用域 · 交互增强与智能体</text>
+  <rect x="342" y="142" width="236" height="44" rx="6" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5"/>
+  <text x="352" y="168" font-size="11" font-weight="600" fill="#333333">AI 大模型应用技术发展历程</text>
+  <rect x="530" y="156" width="38" height="16" rx="3" fill="#43A047"/>
+  <text x="549" y="167" font-size="9" fill="#FFFFFF" text-anchor="middle">已覆盖</text>
+  <rect x="342" y="198" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="460" y="224" font-size="11" fill="#757575" text-anchor="middle">预留 · Agent 框架选型对比</text>
+  <rect x="342" y="254" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="460" y="280" font-size="11" fill="#757575" text-anchor="middle">预留 · 上下文工程详解</text>
+
+  <!-- 数据域 -->
+  <rect x="620" y="100" width="260" height="210" rx="8" fill="#F3E5F5" stroke="#7B1FA2" stroke-width="1.5" filter="url(#s1)"/>
+  <path d="M628,100 H872 Q880,100 880,108 V130 H620 V108 Q620,100 628,100Z" fill="#7B1FA2"/>
+  <text x="750" y="120" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">数据域 · 检索与存储支撑</text>
+  <rect x="632" y="142" width="236" height="44" rx="6" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5"/>
+  <text x="642" y="168" font-size="11" font-weight="600" fill="#333333">向量数据库选型与原理详解</text>
+  <rect x="820" y="156" width="38" height="16" rx="3" fill="#43A047"/>
+  <text x="839" y="167" font-size="9" fill="#FFFFFF" text-anchor="middle">已覆盖</text>
+  <rect x="632" y="198" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="750" y="224" font-size="11" fill="#757575" text-anchor="middle">预留 · 非结构化数据处理</text>
+  <rect x="632" y="254" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="750" y="280" font-size="11" fill="#757575" text-anchor="middle">预留 · 多模态数据管理</text>
+
+  <!-- ===== 第二行 ===== -->
+  <!-- 工具与框架域 -->
+  <rect x="40" y="332" width="260" height="210" rx="8" fill="#FFF3E0" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <path d="M48,332 H292 Q300,332 300,340 V362 H40 V340 Q40,332 48,332Z" fill="#F57C00"/>
+  <text x="170" y="352" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">工具与框架域 · 开发集成设施</text>
+  <rect x="52" y="374" width="236" height="44" rx="6" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5"/>
+  <text x="62" y="400" font-size="11" font-weight="600" fill="#333333">Spring AI 框架详解</text>
+  <rect x="240" y="388" width="38" height="16" rx="3" fill="#43A047"/>
+  <text x="259" y="399" font-size="9" fill="#FFFFFF" text-anchor="middle">已覆盖</text>
+  <rect x="52" y="430" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="170" y="456" font-size="11" fill="#757575" text-anchor="middle">预留 · 推理部署工具链</text>
+  <rect x="52" y="486" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="170" y="512" font-size="11" fill="#757575" text-anchor="middle">预留 · AI 编程工具全景</text>
+
+  <!-- 质量与评估域 -->
+  <rect x="330" y="332" width="260" height="210" rx="8" fill="#FFEBEE" stroke="#E53935" stroke-width="1.5" filter="url(#s1)"/>
+  <path d="M338,332 H582 Q590,332 590,340 V362 H330 V340 Q330,332 338,332Z" fill="#E53935"/>
+  <text x="460" y="352" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">质量与评估域 · 可靠性保障</text>
+  <rect x="342" y="374" width="236" height="44" rx="6" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5"/>
+  <text x="352" y="400" font-size="11" font-weight="600" fill="#333333">AI 开发核心概念详解</text>
+  <rect x="530" y="388" width="38" height="16" rx="3" fill="#43A047"/>
+  <text x="549" y="399" font-size="9" fill="#FFFFFF" text-anchor="middle">已覆盖</text>
+  <rect x="342" y="430" width="236" height="44" rx="6" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5"/>
+  <text x="352" y="456" font-size="10.5" font-weight="600" fill="#333333">AI 大模型幻觉与输出稳定性解决方案</text>
+  <rect x="530" y="444" width="38" height="16" rx="3" fill="#43A047"/>
+  <text x="549" y="455" font-size="9" fill="#FFFFFF" text-anchor="middle">已覆盖</text>
+  <rect x="342" y="486" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="460" y="512" font-size="11" fill="#757575" text-anchor="middle">预留 · 评估体系与可观测性</text>
+
+  <!-- 预留扩展域 -->
+  <rect x="620" y="332" width="260" height="210" rx="8" fill="#ECEFF1" stroke="#546E7A" stroke-width="1.5" stroke-dasharray="6,3" filter="url(#s1)"/>
+  <path d="M628,332 H872 Q880,332 880,340 V362 H620 V340 Q620,332 628,332Z" fill="#546E7A"/>
+  <text x="750" y="352" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">预留扩展域 · 待补知识板块</text>
+  <rect x="632" y="374" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="750" y="400" font-size="11" fill="#757575" text-anchor="middle">预留 · 安全与治理</text>
+  <rect x="632" y="430" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="750" y="456" font-size="11" fill="#757575" text-anchor="middle">预留 · 多模态技术</text>
+  <rect x="632" y="486" width="236" height="44" rx="6" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="750" y="512" font-size="11" fill="#757575" text-anchor="middle">预留 · 行业应用实践</text>
+
+  <!-- 图例 -->
+  <rect x="40" y="564" width="18" height="14" rx="3" fill="#E8F5E9" stroke="#43A047" stroke-width="1.2"/>
+  <text x="64" y="575" font-size="11" fill="#555555">已覆盖文档（体系内分论）</text>
+  <rect x="330" y="564" width="18" height="14" rx="3" fill="#F5F5F5" stroke="#90A4AE" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="354" y="575" font-size="11" fill="#555555">预留扩展位（待后续补充）</text>
+</svg>
