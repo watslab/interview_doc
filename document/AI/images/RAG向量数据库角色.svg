@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 208" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="10" y="10" width="860" height="188" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 标题 -->
+  <text x="440" y="45" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">向量数据库在 RAG 中的角色</text>
+
+  <!-- 绿系分组容器：向量数据库角色 -->
+  <rect x="122" y="70" width="636" height="106" rx="8" fill="#E8F5E9" stroke="#43A047" stroke-width="1.5"/>
+  <text x="138" y="97" text-anchor="start" font-size="13" font-weight="bold" fill="#2E7D32">向量数据库角色</text>
+
+  <rect x="138" y="114" width="180" height="46" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="228" y="134" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">语义理解引擎</text>
+  <text x="228" y="148" text-anchor="middle" font-size="10" fill="#757575">关联相似概念</text>
+
+  <rect x="350" y="114" width="180" height="46" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="134" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">实时知识中枢</text>
+  <text x="440" y="148" text-anchor="middle" font-size="10" fill="#757575">支持高并发查询</text>
+
+  <rect x="562" y="114" width="180" height="46" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="652" y="134" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">幻觉防火墙</text>
+  <text x="652" y="148" text-anchor="middle" font-size="10" fill="#757575">置信度过滤</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah-orange" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#F57C00"/></marker>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="150" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="440" y="52" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">FLAT 索引检索流程</text>
+
+  <!-- 流程节点 -->
+  <rect x="160" y="83" width="160" height="48" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="240" y="107" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">查询向量</text>
+
+  <rect x="360" y="83" width="160" height="48" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="99" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">与所有向量计算距离</text>
+  <text x="440" y="115" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">O(N) 暴力搜索</text>
+
+  <rect x="560" y="83" width="160" height="48" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="640" y="99" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">排序返回 Top-K</text>
+  <text x="640" y="115" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">100% 召回率</text>
+
+  <!-- 连接线（最后绘制，置于最上层） -->
+  <line x1="320" y1="107" x2="360" y2="107" stroke="#F57C00" stroke-width="1.5" marker-end="url(#ah-orange)"/>
+  <line x1="520" y1="107" x2="560" y2="107" stroke="#F57C00" stroke-width="1.5" marker-end="url(#ah-orange)"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 488" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ahR" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#E53935"/></marker>
+    <marker id="ahB" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#1E88E5"/></marker>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="468" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="440" y="44" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">向量数据库核心定位</text>
+
+  <rect x="40" y="70" width="380" height="244" rx="8" fill="#FFEBEE" stroke="#E53935" stroke-width="1.5"/>
+  <text x="56" y="94" font-size="13" font-weight="bold" fill="#C62828">传统数据库局限</text>
+
+  <rect x="110" y="114" width="240" height="40" rx="8" fill="#FFFFFF" stroke="#E53935" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="230" y="131.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">关键词匹配</text>
+  <text x="230" y="144.6" text-anchor="middle" font-size="10" fill="#757575">无法理解语义</text>
+
+  <rect x="110" y="186" width="240" height="40" rx="8" fill="#FFFFFF" stroke="#E53935" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="230" y="203.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">精确查询</text>
+  <text x="230" y="216.6" text-anchor="middle" font-size="10" fill="#757575">无法处理模糊匹配</text>
+
+  <rect x="110" y="258" width="240" height="40" rx="8" fill="#FFFFFF" stroke="#E53935" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="230" y="275.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">结构化数据</text>
+  <text x="230" y="288.6" text-anchor="middle" font-size="10" fill="#757575">难以处理高维向量</text>
+
+  <rect x="460" y="70" width="380" height="244" rx="8" fill="#E3F2FD" stroke="#1E88E5" stroke-width="1.5"/>
+  <text x="476" y="94" font-size="13" font-weight="bold" fill="#1565C0">向量数据库核心能力</text>
+
+  <rect x="530" y="114" width="240" height="40" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="650" y="138.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">语义理解</text>
+
+  <rect x="530" y="186" width="240" height="40" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="650" y="210.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">相似性检索</text>
+
+  <rect x="530" y="258" width="240" height="40" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="650" y="282.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">高维数据处理</text>
+
+  <rect x="60" y="358" width="760" height="100" rx="8" fill="#E8F5E9" stroke="#43A047" stroke-width="1.5"/>
+  <text x="76" y="382" font-size="13" font-weight="bold" fill="#2E7D32">向量数据库解决方案</text>
+
+  <rect x="76" y="402" width="216" height="40" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="184" y="426.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">语义相似度计算</text>
+
+  <rect x="332" y="402" width="216" height="40" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="426.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">近似最近邻 ANN 检索</text>
+
+  <rect x="588" y="402" width="216" height="40" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="696" y="426.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">高效向量索引</text>
+
+  <line x1="230" y1="314" x2="385" y2="358" stroke="#E53935" stroke-width="1.5" marker-end="url(#ahR)"/>
+  <line x1="650" y1="314" x2="495" y2="358" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ahB)"/>
+</svg>

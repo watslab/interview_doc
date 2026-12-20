@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah-gray" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#546E7A"/></marker>
+    <marker id="ah-red" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#E53935"/></marker>
+    <marker id="ah-green" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#43A047"/></marker>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="300" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="440" y="44" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">向量索引算法分类</text>
+
+  <!-- L1 根节点 -->
+  <rect x="380" y="70" width="120" height="40" rx="8" fill="#FFFFFF" stroke="#546E7A" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="90" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">向量索引</text>
+
+  <!-- L2 类别节点 -->
+  <rect x="118" y="152" width="140" height="48" rx="8" fill="#FFFFFF" stroke="#E53935" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="188" y="168" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">精确搜索</text>
+  <text x="188" y="184" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">100% 召回率</text>
+
+  <rect x="454" y="152" width="140" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="524" y="168" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">近似最近邻 ANN</text>
+  <text x="524" y="184" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">牺牲部分精度以换取效率</text>
+
+  <!-- L3 叶子节点 -->
+  <rect x="120" y="242" width="136" height="48" rx="8" fill="#FFFFFF" stroke="#E53935" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="188" y="258" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">FLAT</text>
+  <text x="188" y="274" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">暴力搜索</text>
+
+  <rect x="288" y="242" width="136" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="356" y="258" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">IVF 系列</text>
+  <text x="356" y="274" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">倒排文件索引</text>
+
+  <rect x="456" y="242" width="136" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="524" y="258" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">HNSW</text>
+  <text x="524" y="274" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">分层导航小世界图</text>
+
+  <rect x="624" y="242" width="136" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="692" y="258" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">PQ</text>
+  <text x="692" y="274" text-anchor="middle" font-size="10" fill="#757575" dominant-baseline="central">乘积量化 · 常与 IVF 组合</text>
+
+  <!-- 连接线（最后绘制，置于最上层） -->
+  <line x1="440" y1="110" x2="188" y2="152" stroke="#546E7A" stroke-width="1.5" marker-end="url(#ah-gray)"/>
+  <line x1="440" y1="110" x2="524" y2="152" stroke="#546E7A" stroke-width="1.5" marker-end="url(#ah-gray)"/>
+  <line x1="188" y1="200" x2="188" y2="242" stroke="#E53935" stroke-width="1.5" marker-end="url(#ah-red)"/>
+  <line x1="524" y1="200" x2="356" y2="242" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah-green)"/>
+  <line x1="524" y1="200" x2="524" y2="242" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah-green)"/>
+  <line x1="524" y1="200" x2="692" y2="242" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah-green)"/>
+</svg>

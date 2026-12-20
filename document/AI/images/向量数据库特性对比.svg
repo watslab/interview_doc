@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 364" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="10" y="10" width="860" height="344" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 标题 -->
+  <text x="440" y="45" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">向量数据库功能特性对比</text>
+
+  <!-- 列 1：规模能力（蓝系容器） -->
+  <rect x="42" y="70" width="244" height="262" rx="8" fill="#E3F2FD" stroke="#1E88E5" stroke-width="1.5"/>
+  <text x="58" y="97" text-anchor="start" font-size="13" font-weight="bold" fill="#1565C0">规模能力</text>
+
+  <rect x="58" y="114" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="164" y="134" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Milvus</text>
+  <text x="164" y="148" text-anchor="middle" font-size="10" fill="#757575">十亿级</text>
+
+  <rect x="58" y="192" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="164" y="212" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Qdrant</text>
+  <text x="164" y="226" text-anchor="middle" font-size="10" fill="#757575">亿级</text>
+
+  <rect x="58" y="270" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="164" y="290" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Chroma</text>
+  <text x="164" y="304" text-anchor="middle" font-size="10" fill="#757575">百万级</text>
+
+  <!-- 列 2：索引支持（绿系容器） -->
+  <rect x="318" y="70" width="244" height="262" rx="8" fill="#E8F5E9" stroke="#43A047" stroke-width="1.5"/>
+  <text x="334" y="97" text-anchor="start" font-size="13" font-weight="bold" fill="#2E7D32">索引支持</text>
+
+  <rect x="334" y="114" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="134" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Milvus</text>
+  <text x="440" y="148" text-anchor="middle" font-size="10" fill="#757575">HNSW / IVF / SCANN · 最丰富</text>
+
+  <rect x="334" y="192" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="212" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Qdrant</text>
+  <text x="440" y="226" text-anchor="middle" font-size="10" fill="#757575">HNSW</text>
+
+  <rect x="334" y="270" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="290" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">pgvector</text>
+  <text x="440" y="304" text-anchor="middle" font-size="10" fill="#757575">HNSW / IVF</text>
+
+  <!-- 列 3：部署方式（橙系容器） -->
+  <rect x="594" y="70" width="244" height="262" rx="8" fill="#FFF3E0" stroke="#F57C00" stroke-width="1.5"/>
+  <text x="610" y="97" text-anchor="start" font-size="13" font-weight="bold" fill="#E65100">部署方式</text>
+
+  <rect x="610" y="114" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="716" y="134" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Milvus</text>
+  <text x="716" y="148" text-anchor="middle" font-size="10" fill="#757575">分布式 / K8s</text>
+
+  <rect x="610" y="192" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="716" y="212" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Pinecone</text>
+  <text x="716" y="226" text-anchor="middle" font-size="10" fill="#757575">全托管</text>
+
+  <rect x="610" y="270" width="212" height="46" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="716" y="290" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Chroma</text>
+  <text x="716" y="304" text-anchor="middle" font-size="10" fill="#757575">嵌入式</text>
+</svg>

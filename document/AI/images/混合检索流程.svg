@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 328" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ahb" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#1E88E5"/></marker>
+    <marker id="ahs" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#546E7A"/></marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="10" y="10" width="860" height="308" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 标题 -->
+  <text x="440" y="54" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">混合检索流程</text>
+
+  <!-- 左侧源节点：向量检索（蓝） -->
+  <rect x="90" y="87" width="220" height="60" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="200" y="111.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">向量检索</text>
+  <text x="200" y="130.6" text-anchor="middle" font-size="10" fill="#757575">语义相似</text>
+
+  <!-- 左侧源节点：关键词检索（灰） -->
+  <rect x="90" y="227" width="220" height="60" rx="8" fill="#FFFFFF" stroke="#546E7A" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="200" y="251.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">关键词检索</text>
+  <text x="200" y="270.6" text-anchor="middle" font-size="10" fill="#757575">精确匹配</text>
+
+  <!-- 右侧汇节点：结果融合（绿） -->
+  <rect x="550" y="142" width="240" height="90" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="670" y="180.8" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">结果融合</text>
+  <text x="670" y="201.1" text-anchor="middle" font-size="10" fill="#757575">加权融合 / RRF / 重排序</text>
+
+  <!-- 连接线（最上层）：两路汇聚 -->
+  <line x1="310.75" y1="117" x2="549.25" y2="172" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ahb)"/>
+  <line x1="310.75" y1="257" x2="549.25" y2="202" stroke="#546E7A" stroke-width="1.5" marker-end="url(#ahs)"/>
+</svg>

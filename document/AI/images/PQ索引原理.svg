@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah-green" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#43A047"/></marker>
+    <marker id="ah-orange" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#F57C00"/></marker>
+  </defs>
+
+  <rect x="10" y="10" width="860" height="320" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <text x="440" y="44" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">PQ 索引（乘积量化）原理</text>
+
+  <!-- 上带：压缩过程 -->
+  <rect x="84" y="66" width="712" height="104" rx="8" fill="#E8F5E9" stroke="#43A047" stroke-width="1.5"/>
+  <text x="100" y="86" font-size="13" font-weight="bold" fill="#2E7D32" dominant-baseline="central">压缩过程</text>
+
+  <rect x="104" y="106" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="204" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">向量分割为 m 个子向量</text>
+
+  <rect x="340" y="106" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">每个子向量独立量化</text>
+
+  <rect x="576" y="106" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="676" y="128" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">用聚类中心 ID 表示</text>
+
+  <!-- 下带：查询过程 -->
+  <rect x="84" y="206" width="712" height="104" rx="8" fill="#FFF3E0" stroke="#F57C00" stroke-width="1.5"/>
+  <text x="100" y="226" font-size="13" font-weight="bold" fill="#E65100" dominant-baseline="central">查询过程</text>
+
+  <rect x="104" y="246" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="204" y="268" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">查询向量分割</text>
+
+  <rect x="340" y="246" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="268" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">计算与各子空间中心距离表</text>
+
+  <rect x="576" y="246" width="200" height="44" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="676" y="268" text-anchor="middle" font-size="12" font-weight="600" fill="#333333" dominant-baseline="central">查表累加得到近似距离</text>
+
+  <!-- 连接线（最后绘制，置于最上层） -->
+  <line x1="304" y1="128" x2="340" y2="128" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah-green)"/>
+  <line x1="540" y1="128" x2="576" y2="128" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah-green)"/>
+  <line x1="440" y1="170" x2="440" y2="206" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah-green)"/>
+  <line x1="304" y1="268" x2="340" y2="268" stroke="#F57C00" stroke-width="1.5" marker-end="url(#ah-orange)"/>
+  <line x1="540" y1="268" x2="576" y2="268" stroke="#F57C00" stroke-width="1.5" marker-end="url(#ah-orange)"/>
+</svg>

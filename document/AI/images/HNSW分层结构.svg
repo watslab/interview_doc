@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#546E7A"/></marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="10" y="10" width="860" height="348" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 标题 -->
+  <text x="440" y="46" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">HNSW 分层结构</text>
+
+  <!-- Layer 2：顶层稀疏 -->
+  <rect x="240" y="71" width="400" height="64" rx="8" fill="#FFFFFF" stroke="#E53935" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="272" cy="103" r="3.5" fill="#EF9A9A"/>
+  <circle cx="286" cy="103" r="3.5" fill="#EF9A9A"/>
+  <circle cx="300" cy="103" r="3.5" fill="#EF9A9A"/>
+  <circle cx="580" cy="103" r="3.5" fill="#EF9A9A"/>
+  <circle cx="594" cy="103" r="3.5" fill="#EF9A9A"/>
+  <circle cx="608" cy="103" r="3.5" fill="#EF9A9A"/>
+  <text x="440" y="97.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Layer 2</text>
+  <text x="440" y="116.6" text-anchor="middle" font-size="10" fill="#757575">顶层稀疏 · 全局导航</text>
+
+  <!-- Layer 1：中间层 -->
+  <rect x="240" y="171" width="400" height="64" rx="8" fill="#FFFFFF" stroke="#F57C00" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="272" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="286" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="300" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="314" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="328" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="552" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="566" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="580" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="594" cy="203" r="3.5" fill="#FFB74D"/>
+  <circle cx="608" cy="203" r="3.5" fill="#FFB74D"/>
+  <text x="440" y="197.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Layer 1</text>
+  <text x="440" y="216.6" text-anchor="middle" font-size="10" fill="#757575">中间层 · 区域导航</text>
+
+  <!-- Layer 0：底层稠密 -->
+  <rect x="240" y="271" width="400" height="64" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <circle cx="272" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="286" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="300" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="314" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="328" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="342" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="356" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="370" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="510" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="524" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="538" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="552" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="566" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="580" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="594" cy="303" r="3.5" fill="#A5D6A7"/>
+  <circle cx="608" cy="303" r="3.5" fill="#A5D6A7"/>
+  <text x="440" y="297.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Layer 0</text>
+  <text x="440" y="316.6" text-anchor="middle" font-size="10" fill="#757575">底层稠密 · 全量向量</text>
+
+  <!-- 连接线（最上层）：层间向下导航箭头 -->
+  <line x1="440" y1="135.75" x2="440" y2="170.25" stroke="#546E7A" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="440" y1="235.75" x2="440" y2="270.25" stroke="#546E7A" stroke-width="1.5" marker-end="url(#ah)"/>
+</svg>

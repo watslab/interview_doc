@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 438" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#1E88E5"/></marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="10" y="10" width="860" height="418" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 标题 -->
+  <text x="440" y="46" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">分布式部署架构</text>
+
+  <!-- 顶层：负载均衡（蓝） -->
+  <rect x="352" y="71" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="99.3" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">负载均衡</text>
+
+  <!-- 中层容器：计算节点（蓝系） -->
+  <rect x="122" y="154" width="636" height="108" rx="8" fill="#E3F2FD" stroke="#1E88E5" stroke-width="1.5"/>
+  <text x="138" y="181" text-anchor="start" font-size="13" font-weight="bold" fill="#1565C0">计算节点</text>
+
+  <rect x="138" y="198" width="180" height="48" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="228" y="226" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Node 1</text>
+
+  <rect x="350" y="198" width="180" height="48" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="226" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Node 2</text>
+
+  <rect x="562" y="198" width="180" height="48" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="652" y="226" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">Node 3</text>
+
+  <!-- 底层容器：存储层（灰系） -->
+  <rect x="122" y="297" width="636" height="108" rx="8" fill="#ECEFF1" stroke="#546E7A" stroke-width="1.5"/>
+  <text x="138" y="321" text-anchor="start" font-size="13" font-weight="bold" fill="#37474F">存储层</text>
+
+  <rect x="138" y="341" width="180" height="48" rx="8" fill="#FFFFFF" stroke="#546E7A" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="228" y="369" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">分片 1</text>
+
+  <rect x="350" y="341" width="180" height="48" rx="8" fill="#FFFFFF" stroke="#546E7A" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="369" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">分片 2</text>
+
+  <rect x="562" y="341" width="180" height="48" rx="8" fill="#FFFFFF" stroke="#546E7A" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="652" y="369" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">分片 3</text>
+
+  <!-- 连线（最上层）：负载均衡扇出到 3 个计算节点 -->
+  <line x1="440" y1="119" x2="228" y2="198" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="440" y1="119" x2="440" y2="198" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="440" y1="119" x2="652" y2="198" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <!-- 连线（最上层）：计算节点垂直对应到分片 -->
+  <line x1="228" y1="246" x2="228" y2="341" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="440" y1="246" x2="440" y2="341" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="652" y1="246" x2="652" y2="341" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ah)"/>
+</svg>

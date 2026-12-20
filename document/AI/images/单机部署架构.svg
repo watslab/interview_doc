@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#1E88E5"/></marker>
+    <marker id="ahg" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#546E7A"/></marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="10" y="10" width="860" height="166" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 标题 -->
+  <text x="440" y="57" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">单机部署架构</text>
+
+  <!-- 节点：服务进程（蓝系实线） -->
+  <rect x="104" y="94" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="192" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">应用服务</text>
+
+  <rect x="352" y="94" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#1E88E5" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="440" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">向量数据库</text>
+
+  <!-- 节点：本地磁盘（灰系，基础设施） -->
+  <rect x="600" y="94" width="176" height="48" rx="8" fill="#ECEFF1" stroke="#546E7A" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="688" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">本地磁盘</text>
+
+  <!-- 连线（最上层）：实线=服务调用，虚线=数据持久化 -->
+  <text x="316" y="111.6" text-anchor="middle" font-size="10" fill="#757575">查询 / 写入</text>
+  <line x1="280" y1="118" x2="352" y2="118" stroke="#1E88E5" stroke-width="1.5" marker-end="url(#ah)"/>
+
+  <text x="564" y="111.6" text-anchor="middle" font-size="10" fill="#757575">数据持久化</text>
+  <line x1="528" y1="118" x2="600" y2="118" stroke="#546E7A" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#ahg)"/>
+</svg>

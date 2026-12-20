@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 186" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <filter id="s1"><feDropShadow dx="1" dy="2" flood-color="#000" flood-opacity="0.08" stdDeviation="3"/></filter>
+    <marker id="ah" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6Z" fill="#43A047"/></marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="10" y="10" width="860" height="166" rx="12" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- 标题 -->
+  <text x="440" y="57" text-anchor="middle" font-size="15" font-weight="bold" fill="#333333">云托管部署架构</text>
+
+  <!-- 节点（绿系） -->
+  <rect x="40" y="94" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="128" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">应用服务</text>
+
+  <rect x="248" y="94" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="336" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">云服务 API</text>
+
+  <rect x="456" y="94" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="544" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">托管向量数据库</text>
+
+  <rect x="664" y="94" width="176" height="48" rx="8" fill="#FFFFFF" stroke="#43A047" stroke-width="1.5" filter="url(#s1)"/>
+  <text x="752" y="122" text-anchor="middle" font-size="12" font-weight="600" fill="#333333">自动备份</text>
+
+  <!-- 连线（最上层） -->
+  <line x1="216" y1="118" x2="248" y2="118" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="424" y1="118" x2="456" y2="118" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="632" y1="118" x2="664" y2="118" stroke="#43A047" stroke-width="1.5" marker-end="url(#ah)"/>
+</svg>
